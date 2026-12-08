@@ -15,7 +15,7 @@ Une sélection de travaux audiovisuels est archivée sur Vimeo.
 [https://vimeo.com/showcase/12506689](https://vimeo.com/showcase/12506689)  
 Voir [liste des crédits](https://github.com/eracom/portes-ouvertes-2025/blob/main/assets/pdf/PO25-Salle311-Projections.pdf)
 
-**Diplômes ID** (36 vidéos)  
+**Diplômes ID** (36+ vidéos)  
 [https://vimeo.com/showcase/6829538](https://vimeo.com/showcase/6829538)
 
 **Vidéos du LAB**  
@@ -32,7 +32,7 @@ Voir [liste des crédits](https://github.com/eracom/portes-ouvertes-2025/blob/ma
 [https://vimeo.com/showcase/12149213](https://vimeo.com/showcase/12149213)  
 [Lien Sharepoint](https://eduvaud-my.sharepoint.com/:f:/g/personal/pr51kln_eduvaud_ch/IgBH8XqVoSsQT5gCtDTqwXfnAX9d8jaE4t4OFUT9Z2MzFmQ) 
 
-**Workshops ID** (37 vidéos)  
+**Workshops ID** (37+ vidéos)  
 [https://vimeo.com/showcase/11951621](https://vimeo.com/showcase/11951621)
 
 **Projets ID Divers**  
