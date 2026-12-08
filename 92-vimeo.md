@@ -18,12 +18,15 @@ Voir [liste des crédits](https://github.com/eracom/portes-ouvertes-2025/blob/ma
 **Diplômes ID** (36 vidéos)  
 [https://vimeo.com/showcase/6829538](https://vimeo.com/showcase/6829538)
 
+**Vidéos du LAB**  
+[Dossier vidéos du LAB](https://vimeo.com/share/folder/c27cfcad-4030-4d79-8a95-2d02176b565b)
+
 **Capsules pédagogiques** (4 vidéos)  
 [https://vimeo.com/showcase/12299136](https://vimeo.com/showcase/12299136)
 
 **Tutoriels**  
 [Showcase Tutoriels](https://vimeo.com/showcase/12486955)  
-[Dossier Tutoriels](https://vimeo.com/share/folder/9e3b6778-0e4d-49c1-ae3f-d858ae59f4dd?fl=tl&fe=sl)
+[Dossier Tutoriels](https://vimeo.com/share/folder/9e3b6778-0e4d-49c1-ae3f-d858ae59f4dd)
 
 **Jingles Eracom** (3 vidéos)  
 [https://vimeo.com/showcase/12149213](https://vimeo.com/showcase/12149213)  
