@@ -2,6 +2,7 @@ remote_theme: coursweb/jk-theme
 title: Infos IMD
 description: Informations pour enseignant-es IMD.
 lang: fr-FR
+version: 2026.12.17
 # markdown: GFM
 robots: noindex, nofollow
 chapters:
